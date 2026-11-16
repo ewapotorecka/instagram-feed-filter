@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Feed Filter for Instagram",
+  "version": "0.1.0",
+  "description": "Blur or hide sponsored posts, suggested posts, hashtags and topics you choose in the Instagram web feed.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Feed Filter",
+    "default_popup": "popup.html"
+  }
+}
